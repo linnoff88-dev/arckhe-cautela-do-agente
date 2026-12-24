@@ -1,6 +1,6 @@
 # Cautela do Agente
 
-[![¿La IA cambió tu pedido? Haz que te diga qué se saltó o cambió](guia/assets/banner-es.jpg)](https://inematds.github.io/cautela-do-agente/guia/es/)
+[![¿La IA cambió tu pedido? Haz que te diga qué se saltó o cambió](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cautela-do-agente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Le pides un trabajo a la IA y te responde "terminé". ¿Lo hizo como se lo pedis
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/cautela-do-agente/guia/es/** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-cautela-do-agente/guia/es/** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
 
 ## Pídeselo a tu IA
 
 Abre Claude Code o Codex en la carpeta de tu proyecto y pega:
 
 ```text
-Lee el repositorio https://github.com/inematds/cautela-do-agente (README.es.md, kit/REGRAS.es.md y kit/CONFERIR.es.md). Explícame en lenguaje sencillo qué cambian las dos reglas y qué no garantizan. No cambies nada antes de que yo diga que sí. Después muéstrame en qué archivo de instrucciones de este proyecto entrarían la regla 1 y el atajo "revisa", y el texto exacto de ambos. Cuando te diga que sí, guarda una copia del archivo y agrega la regla 1 y el atajo "revisa", que están en kit/REGRAS.es.md. Pregúntame si también quiero la regla 2.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-cautela-do-agente (README.es.md, kit/REGRAS.es.md y kit/CONFERIR.es.md). Explícame en lenguaje sencillo qué cambian las dos reglas y qué no garantizan. No cambies nada antes de que yo diga que sí. Después muéstrame en qué archivo de instrucciones de este proyecto entrarían la regla 1 y el atajo "revisa", y el texto exacto de ambos. Cuando te diga que sí, guarda una copia del archivo y agrega la regla 1 y el atajo "revisa", que están en kit/REGRAS.es.md. Pregúntame si también quiero la regla 2.
 ```
 
 ## Basado en un documento oficial
@@ -67,7 +67,7 @@ Este kit sirve para que veas qué se saltó o cambió la IA en tu pedido y para 
 ### Descargar y probar
 
 ```bash
-git clone https://github.com/inematds/cautela-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-cautela-do-agente
 cd cautela-do-agente
 python3 -m unittest discover -s testes -p 'teste_*.py'
 ```

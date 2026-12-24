@@ -1,6 +1,6 @@
 # Cautela do Agente
 
-[![Did the AI change your request? Make it say what it skipped or swapped](guia/assets/banner-en.jpg)](https://inematds.github.io/cautela-do-agente/guia/en/)
+[![Did the AI change your request? Make it say what it skipped or swapped](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cautela-do-agente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ You ask the AI to do a job and it replies "done." Was it done the way you asked?
 
 ## 📖 Usage guide
 
-Full guide: **https://inematds.github.io/cautela-do-agente/guia/en/** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
+Full guide: **https://linnoff88-dev.github.io/arckhe-cautela-do-agente/guia/en/** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
 ## Ask your AI
 
 Open Claude Code or Codex in your project folder and paste:
 
 ```text
-Read the repository https://github.com/inematds/cautela-do-agente (README.en.md, kit/REGRAS.en.md and kit/CONFERIR.en.md). Explain to me in plain language what the two rules change and what they don't guarantee. Don't change anything before I say yes. Then show me which instructions file in this project rule 1 and the "check" shortcut would go into, and the exact text of both. Once I say yes, save a copy of the file and add rule 1 and the "check" shortcut, which are in kit/REGRAS.en.md. Ask whether I also want rule 2.
+Read the repository https://github.com/linnoff88-dev/arckhe-cautela-do-agente (README.en.md, kit/REGRAS.en.md and kit/CONFERIR.en.md). Explain to me in plain language what the two rules change and what they don't guarantee. Don't change anything before I say yes. Then show me which instructions file in this project rule 1 and the "check" shortcut would go into, and the exact text of both. Once I say yes, save a copy of the file and add rule 1 and the "check" shortcut, which are in kit/REGRAS.en.md. Ask whether I also want rule 2.
 ```
 
 ## Based on an official document
@@ -67,7 +67,7 @@ This kit helps you see what the AI skipped or swapped in your request, and check
 ### Download and test
 
 ```bash
-git clone https://github.com/inematds/cautela-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-cautela-do-agente
 cd cautela-do-agente
 python3 -m unittest discover -s testes -p 'teste_*.py'
 ```

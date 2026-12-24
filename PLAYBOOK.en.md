@@ -77,7 +77,7 @@ Open `destaques.md` next to `avaliacoes.txt`: count the items and compare two of
 ### Step 6: measure it on your model · ⚙️ script (optional, uses up your plan's quota)
 
 ```bash
-git clone https://github.com/inematds/cautela-do-agente && cd cautela-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-cautela-do-agente && cd cautela-do-agente
 python3 bancada/atalho.py --modelo claude-haiku-5-5 --rodadas 4 --saida meu-atalho.json
 ```
 

@@ -1,6 +1,6 @@
 # Cautela do Agente
 
-[![A IA mudou o seu pedido? Faça ela dizer o que pulou ou trocou](guia/assets/banner.jpg)](https://inematds.github.io/cautela-do-agente/guia/)
+[![A IA mudou o seu pedido? Faça ela dizer o que pulou ou trocou](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cautela-do-agente/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Você pede um trabalho à IA e ela responde "terminei". Foi do jeito que você p
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/cautela-do-agente/guia/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-cautela-do-agente/guia/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
 ## Peça para a sua IA
 
 Abra o Claude Code ou o Codex na pasta do seu projeto e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/cautela-do-agente (README.md, kit/REGRAS.md e kit/CONFERIR.md). Me explique em linguagem simples o que as duas regras mudam e o que elas não garantem. Não mude nada antes do meu sim. Depois me mostre em qual arquivo de instruções deste projeto a regra 1 e o atalho "confira" entrariam e o texto exato dos dois. Com o meu sim, guarde uma cópia do arquivo e acrescente a regra 1 e o atalho "confira", que estão no kit/REGRAS.md. Pergunte se também quero a regra 2.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-cautela-do-agente (README.md, kit/REGRAS.md e kit/CONFERIR.md). Me explique em linguagem simples o que as duas regras mudam e o que elas não garantem. Não mude nada antes do meu sim. Depois me mostre em qual arquivo de instruções deste projeto a regra 1 e o atalho "confira" entrariam e o texto exato dos dois. Com o meu sim, guarde uma cópia do arquivo e acrescente a regra 1 e o atalho "confira", que estão no kit/REGRAS.md. Pergunte se também quero a regra 2.
 ```
 
 ## Baseado em documento oficial
@@ -67,7 +67,7 @@ Este kit serve para você ver o que a IA pulou ou trocou no seu pedido e conferi
 ### Baixar e testar
 
 ```bash
-git clone https://github.com/inematds/cautela-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-cautela-do-agente
 cd cautela-do-agente
 python3 -m unittest discover -s testes -p 'teste_*.py'
 ```

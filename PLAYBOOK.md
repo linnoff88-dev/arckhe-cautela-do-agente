@@ -77,7 +77,7 @@ Abra `destaques.md` ao lado de `avaliacoes.txt`: conte os itens e compare dois d
 ### Passo 6: medir no seu modelo · ⚙️ script (opcional, gasta a cota do seu plano)
 
 ```bash
-git clone https://github.com/inematds/cautela-do-agente && cd cautela-do-agente
+git clone https://github.com/linnoff88-dev/arckhe-cautela-do-agente && cd cautela-do-agente
 python3 bancada/atalho.py --modelo claude-haiku-5-5 --rodadas 4 --saida meu-atalho.json
 ```
 
